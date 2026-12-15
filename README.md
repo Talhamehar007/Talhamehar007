@@ -1,48 +1,94 @@
-<h1 align="center">Hi, I'm Abu Talha 👋</h1>
-
 <p align="center">
-  <strong>Self-taught developer building practical, local-first software.</strong>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Abu Talha (@Talhamehar007) — Local-first software & Apple Silicon engineering" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://abutalha.co.uk/">Website</a> ·
-  <a href="https://github.com/Talhamehar007?tab=repositories">Projects</a> ·
-  <a href="https://twitter.com/talhamehar007">X / Twitter</a>
+  <a href="https://abutalha.co.uk/"><strong>abutalha.co.uk</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/Talhamehar007?tab=repositories"><strong>Repositories</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://x.com/talhamehar007"><strong>X (@talhamehar007)</strong></a>
 </p>
 
-## About me
-
-- 🐧 I enjoy Linux, self-hosting, networking, and privacy-conscious software.
-- 🛠️ I build tools that solve real problems, from automation scripts to local AI workflows.
-- 🍎 I experiment with high-performance media and machine-learning workloads on Apple Silicon.
-- 🌱 I'm currently deepening my skills in Python, Rust, TypeScript, and modern web development.
-- 🤝 I'm open to collaborating on useful open-source and local-first projects.
-
-## What I work with
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-## Featured projects
-
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [abutalha.co.uk](https://github.com/Talhamehar007/abutalha.co.uk) | My personal website and home for the things I build. | React, CSS |
-| [screen-capture](https://github.com/Talhamehar007/screen-capture) | Captures the screen for local AI workflows. | Rust |
-| [lazy-potato](https://github.com/Talhamehar007/lazy-potato) | Automates common setup tasks after a fresh Linux installation. | Shell |
-| [pyutils](https://github.com/Talhamehar007/pyutils) | A collection of small, reusable Python utilities. | Python |
-
-## Current interests
-
-```text
-local-first AI · self-hosted services · automation · media tooling · privacy
-```
+### Selected Work
 
 <p align="center">
-  <em>Always learning, building, and making the next version a little better.</em>
+  <a href="https://github.com/Talhamehar007/dog">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dog-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-dog-light.svg" />
+      <img alt="dog — Native Rust GUI source viewer & editor" src="./assets/card-dog-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/Talhamehar007/gpufetch">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-gpufetch-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-gpufetch-light.svg" />
+      <img alt="gpufetch — Apple Silicon Metal & IOKit GPU support" src="./assets/card-gpufetch-dark.svg" width="49%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Talhamehar007/immich-experimental">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-immich-experimental-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-immich-experimental-light.svg" />
+      <img alt="immich-experimental — Apple Silicon native ML & video AI" src="./assets/card-immich-experimental-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/Talhamehar007/fetch-logos">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-fetch-logos-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-fetch-logos-light.svg" />
+      <img alt="fetch-logos — macOS Fastfetch layouts & animations" src="./assets/card-fetch-logos-dark.svg" width="49%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Talhamehar007/screen-capture">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-screen-capture-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-screen-capture-light.svg" />
+      <img alt="screen-capture — Native screen capture for local AI" src="./assets/card-screen-capture-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/Talhamehar007/abutalha.co.uk">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-abutalha-site-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-abutalha-site-light.svg" />
+      <img alt="abutalha.co.uk — Personal website & portfolio" src="./assets/card-abutalha-site-dark.svg" width="49%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <sub>
+    <strong>Also worth exploring:</strong>
+    <a href="https://github.com/Talhamehar007/cpufetch">cpufetch</a> ·
+    <a href="https://github.com/Talhamehar007/scratch">scratch</a> ·
+    <a href="https://github.com/Talhamehar007/immich-apple-silicon">immich-apple-silicon</a> ·
+    <a href="https://github.com/Talhamehar007/lazy-potato">lazy-potato</a> ·
+    <a href="https://github.com/Talhamehar007/linux-bible">linux-bible</a> ·
+    <a href="https://github.com/Talhamehar007/pyutils">pyutils</a>
+  </sub>
+</p>
+
+### Stack & Engineering Focus
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img alt="Technical Stack — Systems & Native, Apple Silicon & AI, Web & 3D UI, Infra & Self-Hosting" src="./assets/stack-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <sub>Open to collaborating on local-first tools, Apple Silicon optimization, and practical open-source software.</sub>
 </p>
