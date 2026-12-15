@@ -17,54 +17,15 @@
 ### Selected Work
 
 <p align="center">
-  <a href="https://github.com/Talhamehar007/dog">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dog-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-dog-light.svg" />
-      <img alt="dog — Native Rust GUI source viewer & editor" src="./assets/card-dog-dark.svg" width="49%" />
-    </picture>
-  </a>
-  <a href="https://github.com/Talhamehar007/gpufetch">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-gpufetch-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-gpufetch-light.svg" />
-      <img alt="gpufetch — Apple Silicon Metal & IOKit GPU support" src="./assets/card-gpufetch-dark.svg" width="49%" />
-    </picture>
-  </a>
+  <a href="https://github.com/Talhamehar007/dog"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-dog-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-dog-light.svg" /><img alt="dog — Native Rust GUI source viewer & editor" src="./assets/card-dog-dark.svg" width="49%" /></picture></a>&nbsp;<a href="https://github.com/Talhamehar007/gpufetch"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-gpufetch-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-gpufetch-light.svg" /><img alt="gpufetch — Apple Silicon Metal & IOKit GPU support" src="./assets/card-gpufetch-dark.svg" width="49%" /></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Talhamehar007/immich-experimental">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-immich-experimental-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-immich-experimental-light.svg" />
-      <img alt="immich-experimental — Apple Silicon native ML & video AI" src="./assets/card-immich-experimental-dark.svg" width="49%" />
-    </picture>
-  </a>
-  <a href="https://github.com/Talhamehar007/fetch-logos">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-fetch-logos-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-fetch-logos-light.svg" />
-      <img alt="fetch-logos — macOS Fastfetch layouts & animations" src="./assets/card-fetch-logos-dark.svg" width="49%" />
-    </picture>
-  </a>
+  <a href="https://github.com/Talhamehar007/immich-experimental"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-immich-experimental-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-immich-experimental-light.svg" /><img alt="immich-experimental — Apple Silicon native ML & video AI" src="./assets/card-immich-experimental-dark.svg" width="49%" /></picture></a>&nbsp;<a href="https://github.com/Talhamehar007/fetch-logos"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fetch-logos-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-fetch-logos-light.svg" /><img alt="fetch-logos — macOS Fastfetch layouts & animations" src="./assets/card-fetch-logos-dark.svg" width="49%" /></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Talhamehar007/screen-capture">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-screen-capture-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-screen-capture-light.svg" />
-      <img alt="screen-capture — Native screen capture for local AI" src="./assets/card-screen-capture-dark.svg" width="49%" />
-    </picture>
-  </a>
-  <a href="https://github.com/Talhamehar007/abutalha.co.uk">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-abutalha-site-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-abutalha-site-light.svg" />
-      <img alt="abutalha.co.uk — Personal website & portfolio" src="./assets/card-abutalha-site-dark.svg" width="49%" />
-    </picture>
-  </a>
+  <a href="https://github.com/Talhamehar007/screen-capture"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-screen-capture-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-screen-capture-light.svg" /><img alt="screen-capture — Native screen capture for local AI" src="./assets/card-screen-capture-dark.svg" width="49%" /></picture></a>&nbsp;<a href="https://github.com/Talhamehar007/abutalha.co.uk"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-abutalha-site-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-abutalha-site-light.svg" /><img alt="abutalha.co.uk — Personal website & portfolio" src="./assets/card-abutalha-site-dark.svg" width="49%" /></picture></a>
 </p>
 
 <p align="center">
