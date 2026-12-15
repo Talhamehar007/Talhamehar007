@@ -1,0 +1,38 @@
+name: Update Profile Stats
+
+on:
+  schedule:
+    # Run daily at 04:15 UTC
+    - cron: "15 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-stats
+  cancel-in-progress: true
+
+jobs:
+  update-hero-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Regenerate hero SVG banners with live GitHub stats
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_assets.py --fetch
+
+      - name: Commit updated hero SVGs if changed
+        run: |
+          if git diff --quiet assets/; then
+            echo "No stat changes detected; skipping commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/hero-dark.svg assets/hero-light.svg
+          git commit -m "chore(stats): refresh profile hero counts"
+          git push

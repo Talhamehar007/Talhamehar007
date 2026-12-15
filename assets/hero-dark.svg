@@ -35,12 +35,12 @@
 
   <!-- Bottom verified telemetry bar -->
   <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
-    <text x="34" y="200" font-size="17" font-weight="700" fill="#f0f3f7">2,518</text>
-    <text x="88" y="199" font-size="12" fill="#727e8f">contributions (12 mo)</text>
+    <text x="34" y="200" font-size="17" font-weight="700" fill="#f0f3f7">2,520</text>
+    <text x="91.0" y="199" font-size="12" fill="#727e8f">contributions (12 mo)</text>
 
     <line x1="234" y1="184" x2="234" y2="210" stroke="#212936" stroke-width="1"/>
     <text x="254" y="200" font-size="17" font-weight="700" fill="#f0f3f7">44</text>
-    <text x="282" y="199" font-size="12" fill="#727e8f">public repositories</text>
+    <text x="281.2" y="199" font-size="12" fill="#727e8f">public repositories</text>
 
     <line x1="418" y1="184" x2="418" y2="210" stroke="#212936" stroke-width="1"/>
     <text x="438" y="199" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#98a4b5">Rust  ·  Python  ·  C / C++  ·  TypeScript  ·  Metal</text>

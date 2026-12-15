@@ -3,12 +3,52 @@
 
 from __future__ import annotations
 
+import argparse
+import json
+import os
+import urllib.request
 from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 ASSETS.mkdir(parents=True, exist_ok=True)
+LOGIN = "Talhamehar007"
+DEFAULT_CONTRIBUTIONS = 2520
+DEFAULT_REPOS = 44
+
+
+def fetch_github_stats(login: str, token: str) -> tuple[int, int]:
+    """Fetch live 12-month contribution total and public repo count via GitHub GraphQL."""
+    query = """
+    query($login: String!) {
+      user(login: $login) {
+        repositories(privacy: PUBLIC) { totalCount }
+        contributionsCollection {
+          contributionCalendar { totalContributions }
+        }
+      }
+    }
+    """
+    payload = json.dumps({"query": query, "variables": {"login": login}}).encode("utf-8")
+    req = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=payload,
+        headers={
+            "Authorization": f"Bearer {token}",
+            "Content-Type": "application/json",
+            "User-Agent": f"{login}-profile-updater",
+        },
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    if "errors" in data:
+        raise RuntimeError(f"GitHub GraphQL error: {data['errors']}")
+    user = data["data"]["user"]
+    contribs = int(user["contributionsCollection"]["contributionCalendar"]["totalContributions"])
+    repos = int(user["repositories"]["totalCount"])
+    return contribs, repos
 
 THEMES = {
     "dark": {
@@ -55,8 +95,12 @@ FONT_SANS = "-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', In
 FONT_MONO = "'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', Menlo, monospace"
 
 
-def render_hero(mode: str) -> str:
+def render_hero(mode: str, contributions: int = DEFAULT_CONTRIBUTIONS, public_repos: int = DEFAULT_REPOS) -> str:
     t = THEMES[mode]
+    contrib_str = f"{contributions:,}"
+    repos_str = f"{public_repos:,}"
+    contrib_label_x = 34 + max(48, len(contrib_str) * 10.6 + 4)
+    repos_label_x = 254 + max(24, len(repos_str) * 10.6 + 6)
     # Subtle dot matrix on right side
     dots = []
     for row in range(6):
@@ -106,12 +150,12 @@ def render_hero(mode: str) -> str:
 
   <!-- Bottom verified telemetry bar -->
   <g font-family="{FONT_SANS}">
-    <text x="34" y="200" font-size="17" font-weight="700" fill="{t['ink']}">2,518</text>
-    <text x="88" y="199" font-size="12" fill="{t['muted']}">contributions (12 mo)</text>
+    <text x="34" y="200" font-size="17" font-weight="700" fill="{t['ink']}">{contrib_str}</text>
+    <text x="{contrib_label_x:.1f}" y="199" font-size="12" fill="{t['muted']}">contributions (12 mo)</text>
 
     <line x1="234" y1="184" x2="234" y2="210" stroke="{t['border_soft']}" stroke-width="1"/>
-    <text x="254" y="200" font-size="17" font-weight="700" fill="{t['ink']}">44</text>
-    <text x="282" y="199" font-size="12" fill="{t['muted']}">public repositories</text>
+    <text x="254" y="200" font-size="17" font-weight="700" fill="{t['ink']}">{repos_str}</text>
+    <text x="{repos_label_x:.1f}" y="199" font-size="12" fill="{t['muted']}">public repositories</text>
 
     <line x1="418" y1="184" x2="418" y2="210" stroke="{t['border_soft']}" stroke-width="1"/>
     <text x="438" y="199" font-family="{FONT_MONO}" font-size="12" fill="{t['sub']}">Rust  ·  Python  ·  C / C++  ·  TypeScript  ·  Metal</text>
@@ -260,8 +304,22 @@ def render_stack(mode: str) -> str:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Generate dual-theme profile SVG assets.")
+    parser.add_argument("--fetch", action="store_true", help="Fetch live stats from GitHub GraphQL using GITHUB_TOKEN")
+    parser.add_argument("--contributions", type=int, default=DEFAULT_CONTRIBUTIONS)
+    parser.add_argument("--repos", type=int, default=DEFAULT_REPOS)
+    args = parser.parse_args()
+
+    contributions, repos = args.contributions, args.repos
+    if args.fetch:
+        token = os.environ.get("GITHUB_TOKEN", "").strip()
+        if not token:
+            raise SystemExit("GITHUB_TOKEN is required when --fetch is set")
+        contributions, repos = fetch_github_stats(LOGIN, token)
+        print(f"Fetched live GitHub stats for {LOGIN}: {contributions:,} contributions, {repos} public repos")
+
     for mode in ("dark", "light"):
-        (ASSETS / f"hero-{mode}.svg").write_text(render_hero(mode), encoding="utf-8")
+        (ASSETS / f"hero-{mode}.svg").write_text(render_hero(mode, contributions, repos), encoding="utf-8")
         (ASSETS / f"stack-{mode}.svg").write_text(render_stack(mode), encoding="utf-8")
         for p in PROJECTS:
             (ASSETS / f"card-{p['slug']}-{mode}.svg").write_text(render_card(p, mode), encoding="utf-8")
