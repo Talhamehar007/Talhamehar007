@@ -35,7 +35,7 @@
 
   <!-- Bottom verified telemetry bar -->
   <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
-    <text x="34" y="200" font-size="17" font-weight="700" fill="#f0f3f7">2,701</text>
+    <text x="34" y="200" font-size="17" font-weight="700" fill="#f0f3f7">2,714</text>
     <text x="91.0" y="199" font-size="12" fill="#727e8f">contributions (12 mo)</text>
 
     <line x1="234" y1="184" x2="234" y2="210" stroke="#212936" stroke-width="1"/>
